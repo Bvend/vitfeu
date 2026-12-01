@@ -1,0 +1,23 @@
+Phase 0 — Cadre
+Choisir le doc à remplir : SysRD (exigences système) ou StkRD (besoins stakeholders). Pour 6 diagrammes SysML, SysRD colle mieux ; garde StkRD seulement si ton cours l’exige.
+Couper du template tout ce que tu ne vas pas documenter (ex. transport, confidentialité, disposal, manufacturing…).
+Garder une structure courte liée aux diagrammes : intro / présentation VITFEU / exigences / architecture / scénarios-comportement / annexes screenshots.
+Phase 1 — Contenu du modèle (avant Rhapsody)
+Lister 5–10 exigences depuis tes PPTX (autonomie 6 h, 4 opérateurs, hydrants, liaison COAF, canons du marché, etc.).
+Définir les blocs : VITFEU, sous-systèmes (Chassis, CanonsEau, Detection, Comms, Reservoir, …) + acteurs externes (COAF, EAUDAIR, Operateur, Hydrant).
+Choisir 1 scénario à raconter partout (ex. : intervention feu de forêt) — c’est ce scénario qui alimente activité, séquence et états.
+Phase 2 — Les 6 diagrammes (ordre recommandé)
+Requirements Diagram — exigences + quelques liens (derive / satisfy / refine).
+Block Definition Diagram (BDD) — composition de VITFEU + acteurs du contexte SOLFER.
+Internal Block Diagram (IBD) — ports / connecteurs entre sous-systèmes (eau, fuel, radio, commandes).
+Activity Diagram — flux de l’intervention (déploiement → détection → arrosage → fin).
+Sequence Diagram — échanges dans le même scénario (Opérateur, VITFEU, COAF…).
+State Diagram — modes de VITFEU (Repos / en route / déployé / combat / retour / panne ).
+Phase 3 — Captures et doc
+Faire un print clair de chaque diagramme (plein écran, légendes lisibles).
+Remplir les sections du doc : texte court + figure + 2–3 phrases d’explication par diagramme.
+Relire : cohérence noms/exigences entre Rhapsody et le Word, supprimer le reste du template.
+Ordre de travail pratique
+exigences écrites → BDD → IBD → activité → séquence → états → screenshots → rédaction doc
+
+Dis-moi par quelle étape tu veux commencer en détail : choix/coupe du template, liste des exigences, ou premier diagramme dans Rhapsody.
