@@ -1,23 +1,25 @@
-Phase 0 — Cadre
-Choisir le doc à remplir : SysRD (exigences système) ou StkRD (besoins stakeholders). Pour 6 diagrammes SysML, SysRD colle mieux ; garde StkRD seulement si ton cours l’exige.
-Couper du template tout ce que tu ne vas pas documenter (ex. transport, confidentialité, disposal, manufacturing…).
-Garder une structure courte liée aux diagrammes : intro / présentation VITFEU / exigences / architecture / scénarios-comportement / annexes screenshots.
-Phase 1 — Contenu du modèle (avant Rhapsody)
-Lister 5–10 exigences depuis tes PPTX (autonomie 6 h, 4 opérateurs, hydrants, liaison COAF, canons du marché, etc.).
-Définir les blocs : VITFEU, sous-systèmes (Chassis, CanonsEau, Detection, Comms, Reservoir, …) + acteurs externes (COAF, EAUDAIR, Operateur, Hydrant).
-Choisir 1 scénario à raconter partout (ex. : intervention feu de forêt) — c’est ce scénario qui alimente activité, séquence et états.
-Phase 2 — Les 6 diagrammes (ordre recommandé)
-Requirements Diagram — exigences + quelques liens (derive / satisfy / refine).
-Block Definition Diagram (BDD) — composition de VITFEU + acteurs du contexte SOLFER.
-Internal Block Diagram (IBD) — ports / connecteurs entre sous-systèmes (eau, fuel, radio, commandes).
-Activity Diagram — flux de l’intervention (déploiement → détection → arrosage → fin).
-Sequence Diagram — échanges dans le même scénario (Opérateur, VITFEU, COAF…).
-State Diagram — modes de VITFEU (Repos / en route / déployé / combat / retour / panne ).
-Phase 3 — Captures et doc
-Faire un print clair de chaque diagramme (plein écran, légendes lisibles).
-Remplir les sections du doc : texte court + figure + 2–3 phrases d’explication par diagramme.
-Relire : cohérence noms/exigences entre Rhapsody et le Word, supprimer le reste du template.
-Ordre de travail pratique
-exigences écrites → BDD → IBD → activité → séquence → états → screenshots → rédaction doc
+Ordre de travail VITFEU
+1. Contenu du modèle → docs/phase1-modele-contenu.md (FAIT)
+2. Remplir StkRD + SysRD (texte + placeholders figures) (FAIT)
+3. 6 diagrammes Rhapsody (FAIT via API Java) → captures → insertion dans les docs (EN COURS / reste captures)
 
-Dis-moi par quelle étape tu veux commencer en détail : choix/coupe du template, liste des exigences, ou premier diagramme dans Rhapsody.
+Phase 1 — Contenu du modèle
+15 exigences, blocs VITFEU + acteurs, scénario feu de forêt.
+Détail : docs/phase1-modele-contenu.md
+
+Phase 2 — Docs Word (ne pas supprimer les sections du template)
+StkRD + SysRD remplis avec exigences typées et placeholders diagrammes.
+
+Phase 3 — Les 6 diagrammes (package Rhapsody VITFEU_Model)
+Créés par tools/VitfeuRhapsodyBuilder.java :
+1. REQ_VITFEU — Requirements Diagram
+2. BDD_VITFEU_Contexte — Block Definition Diagram
+3. IBD_VITFEU — Structure Diagram (sur bloc VITFEU)
+4. activity_4 (display ACT_Intervention_Feu_Foret) — Activity avec 8 étapes + transitions
+5. SEQ_Intervention_Feu_Foret — Sequence (lifelines COAF/Operateur/VITFEU/Detection/EAUDAIR ; messages à tracer à la main)
+6. STM_VITFEU_Modes — Statechart sur VITFEU (En_base…Panne)
+
+Relancer le builder (Rhapsody ouvert sur le projet) :
+  C:\Rhapsody\jdk\bin\java -Djava.library.path=C:\Rhapsody\Share\JavaAPI -cp tools\out;C:\Rhapsody\Share\JavaAPI\rhapsody.jar VitfeuRhapsodyBuilder
+
+Reste : retoucher le layout dans Rhapsody, ajouter les messages du SEQ, screenshots → Word.
