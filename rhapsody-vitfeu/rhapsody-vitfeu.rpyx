@@ -54,8 +54,8 @@
 					
 				</IRPYRawContainer>
 			</Stereotypes>
-			<_modifiedTimeWeak type="a">12.1.2026::10:44:38</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.1.2026::10:44:38</_modifiedTime>
+			<_modifiedTimeWeak type="a">12.2.2026::8:59:56</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.2.2026::8:59:56</_modifiedTime>
 			<_UserColors type="w">
 				<IRPYRawContainer type="e">
 					<value>16777215</value>
@@ -134,6 +134,7 @@
 				<value>GUID 51e6da18-d554-44cc-bdff-59d0c94f1c33</value>
 				<value>GUID 417ea122-2a18-47a9-b64d-cc9929e334eb</value>
 				<value>GUID 0aa6f1e4-60d1-493a-b35f-c74ccfd51f58</value>
+				<value>GUID dee6d3b7-e21d-4f81-a5c9-5d962a01cdd1</value>
 				<value>GUID 3c7fe46b-de36-4586-b181-58bae0c5164d</value>
 			</AggregatesList>
 		</IProject>
@@ -921,18 +922,42 @@ Right-click this Requirements Importer and select \b CSV Import Settings\par%0D
 					
 				</IRPYRawContainer>
 			</Stereotypes>
-			<_modifiedTimeWeak type="a">12.1.2026::10:44:35</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.1.2026::10:44:38</_modifiedTime>
+			<_modifiedTimeWeak type="a">12.2.2026::9:0:9</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.2.2026::9:0:9</_modifiedTime>
 			<_lastID type="a">1</_lastID>
-			<weakCGTime type="a">12.1.2026::10:44:35</weakCGTime>
+			<weakCGTime type="a">12.2.2026::9:0:9</weakCGTime>
 			<strongCGTime type="a">12.1.2026::10:44:35</strongCGTime>
 			<_defaultComposite type="s">GUID c1f207e6-3640-4dc1-9877-cd105587db1e</_defaultComposite>
 			<_eventsBaseID type="a">-1</_eventsBaseID>
-			<_configurationRelatedTime type="a">1.2.1990::0:0:0</_configurationRelatedTime>
+			<_configurationRelatedTime type="a">12.2.2026::9:0:9</_configurationRelatedTime>
 			<AggregatesList type="e">
+				<value>GUID 243ac4d9-8af1-42aa-8b20-65463d1ade5c</value>
 				<value>GUID c1f207e6-3640-4dc1-9877-cd105587db1e</value>
 			</AggregatesList>
 		</ISubsystem>
+		<IAssociationClass type="e">
+			<_id type="a">GUID 243ac4d9-8af1-42aa-8b20-65463d1ade5c</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">Owner_Part</_name>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.2.2026::9:0:9</_modifiedTime>
+			<weakCGTime type="a">1.2.1990::0:0:0</weakCGTime>
+			<strongCGTime type="a">1.2.1990::0:0:0</strongCGTime>
+			<_itsStateChart type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_itsStateChart>
+			<_classModifier type="a">Unspecified</_classModifier>
+			<_isClass type="a">0</_isClass>
+			<m_end1 type="r">
+				<IHandle type="e">
+				</IHandle>
+			</m_end1>
+			<m_end2 type="r">
+				<IHandle type="e">
+				</IHandle>
+			</m_end2>
+		</IAssociationClass>
 		<IClass type="e">
 			<_id type="a">GUID c1f207e6-3640-4dc1-9877-cd105587db1e</_id>
 			<_myState type="a">40960</_myState>
@@ -1005,17 +1030,245 @@ Right-click this Requirements Importer and select \b CSV Import Settings\par%0D
 					
 				</IRPYRawContainer>
 			</Stereotypes>
-			<_modifiedTimeWeak type="a">12.1.2026::10:44:35</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.1.2026::10:44:38</_modifiedTime>
-			<weakCGTime type="a">12.1.2026::10:44:35</weakCGTime>
+			<_modifiedTimeWeak type="a">12.2.2026::9:0:9</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.2.2026::9:0:9</_modifiedTime>
+			<weakCGTime type="a">12.2.2026::9:0:9</weakCGTime>
 			<strongCGTime type="a">12.1.2026::10:44:35</strongCGTime>
 			<_defaultComposite type="s">GUID 83696cb4-a82c-480e-bed8-04c7da59b201</_defaultComposite>
 			<_eventsBaseID type="a">-1</_eventsBaseID>
 			<_configurationRelatedTime type="a">1.2.1990::0:0:0</_configurationRelatedTime>
 			<AggregatesList type="e">
+				<value>GUID c2d76711-a839-4304-ae96-6a80c217d4cf</value>
 				<value>GUID 83696cb4-a82c-480e-bed8-04c7da59b201</value>
 			</AggregatesList>
 		</ISubsystem>
+		<IMSC type="e">
+			<_id type="a">GUID c2d76711-a839-4304-ae96-6a80c217d4cf</_id>
+			<_myState type="a">8192</_myState>
+			<_properties type="p"><IPropertyContainer type="e">
+				<Subjects type="c">
+					<IRPYRawContainer type="e">
+						<IPropertySubject type="e">
+							<_Name type="a">Format</_Name>
+							<Metaclasses type="c">
+								<IRPYRawContainer type="e">
+									<IPropertyMetaclass type="e">
+										<_Name type="a">DiagramFrame</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">DefaultSize</_Name>
+													<_Value type="a">20,20,590,500</_Value>
+													<_Type type="a">String</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Fill.FillColor</_Name>
+													<_Value type="a">247,247,247</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Fill.Transparent_Fill</_Name>
+													<_Value type="a">0</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Font</_Name>
+													<_Value type="a">Tahoma</_Value>
+													<_Type type="a">String</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Size</_Name>
+													<_Value type="a">8</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Weight@Child.NameCompartment@Name</_Name>
+													<_Value type="a">700</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineColor</_Name>
+													<_Value type="a">194,192,192</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineWidth</_Name>
+													<_Value type="a">1</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+								</IRPYRawContainer>
+							</Metaclasses>
+						</IPropertySubject>
+						
+					</IRPYRawContainer>
+				</Subjects>
+			</IPropertyContainer>
+			</_properties>
+			<_name type="a">TmpSD</_name>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.2.2026::9:0:9</_modifiedTime>
+			<_lastModifiedTime type="a">12.2.2026::9:0:9</_lastModifiedTime>
+			<m_hReferencedDiagram type="r">
+				<IHandle type="e">
+				</IHandle>
+			</m_hReferencedDiagram>
+			<_defaultSubsystem type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">ISubsystem</_hm2Class>
+					<_hname type="a">ScenarioModeling</_hname>
+					<_hid type="a">GUID 0aa6f1e4-60d1-493a-b35f-c74ccfd51f58</_hid>
+				</IHandle>
+			</_defaultSubsystem>
+			<m_pICollaboration type="p"><ICollaboration type="e">
+				<_id type="a">GUID 656d2774-ae81-4dd8-8a0e-5f14d51761e2</_id>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.1.1970::1:0:0</_modifiedTime>
+			</ICollaboration>
+			</m_pICollaboration>
+			<AggregatesList type="e">
+				<value>GUID 7868d0f0-cc60-418c-be8d-d8aa66b25dcf</value>
+			</AggregatesList>
+		</IMSC>
+		<CGIMscChart type="e">
+			<vLadderMargin type="a">20</vLadderMargin>
+			<m_usingActivationBar type="a">0</m_usingActivationBar>
+			<_id type="a">GUID 7868d0f0-cc60-418c-be8d-d8aa66b25dcf</_id>
+			<m_type type="a">0</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IMSC</_hm2Class>
+					<_hsubsystem type="a">ScenarioModeling</_hsubsystem>
+					<_hname type="a">TmpSD</_hname>
+					<_hid type="a">GUID c2d76711-a839-4304-ae96-6a80c217d4cf</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s"></m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">0</m_drawBehavior>
+			<m_bIsPreferencesInitialized type="a">0</m_bIsPreferencesInitialized>
+			<elementList type="a">2</elementList>
+			
+			<m_access type="a">'Z'</m_access>
+			<m_modified type="a">'N'</m_modified>
+			<m_nModifyDate type="a">0</m_nModifyDate>
+			<m_nCreateDate type="a">0</m_nCreateDate>
+			<m_bScaleWithZoom type="a">1</m_bScaleWithZoom>
+			<m_arrowStyle type="a">'S'</m_arrowStyle>
+			<m_pRoot type="s">GUID 0a72dd09-5189-4d73-b11a-9c2c8e75f252</m_pRoot>
+			<m_currentLeftTop type="a">0 0 </m_currentLeftTop>
+			<m_currentRightBottom type="a">0 0 </m_currentRightBottom>
+			<m_bFreezeCompartmentContent type="a">0</m_bFreezeCompartmentContent>
+			<AggregatesList type="e">
+				<value>GUID 0a72dd09-5189-4d73-b11a-9c2c8e75f252</value>
+				<value>GUID 5c39a22f-34e9-4706-b324-b96e165224da</value>
+			</AggregatesList>
+		</CGIMscChart>
+		<CGIBox type="e">
+			<_id type="a">GUID 0a72dd09-5189-4d73-b11a-9c2c8e75f252</_id>
+			<m_type type="a">108</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">ICollaboration</_hm2Class>
+					<_hid type="a">GUID 656d2774-ae81-4dd8-8a0e-5f14d51761e2</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s"></m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">0</m_drawBehavior>
+			<m_bIsPreferencesInitialized type="a">0</m_bIsPreferencesInitialized>
+			<m_polygon type="a">0 </m_polygon>
+			<m_nNameFormat type="a">0</m_nNameFormat>
+			<m_nIsNameFormat type="a">0</m_nIsNameFormat>
+		</CGIBox>
+		<CGIDiagramFrame type="e">
+			<_id type="a">GUID 5c39a22f-34e9-4706-b324-b96e165224da</_id>
+			<m_type type="a">203</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s">GUID 0a72dd09-5189-4d73-b11a-9c2c8e75f252</m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">4096</m_drawBehavior>
+			<m_transform type="a">2.63889 0 0 3.63636 20 20 </m_transform>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_AdditionalLabel type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">1</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_AdditionalLabel>
+			<m_polygon type="a">4 0 0  0 132  216 132  216 0  </m_polygon>
+			<m_nNameFormat type="a">0</m_nNameFormat>
+			<m_nIsNameFormat type="a">0</m_nIsNameFormat>
+		</CGIDiagramFrame>
 		<IClass type="e">
 			<_id type="a">GUID 83696cb4-a82c-480e-bed8-04c7da59b201</_id>
 			<_myState type="a">40960</_myState>
@@ -1030,6 +1283,10 @@ Right-click this Requirements Importer and select \b CSV Import Settings\par%0D
 			</_itsStateChart>
 			<_classModifier type="a">Unspecified</_classModifier>
 		</IClass>
+		<ISubsystem type="e">
+			<fileName type="a">VITFEU_Model</fileName>
+			<_id type="a">GUID dee6d3b7-e21d-4f81-a5c9-5d962a01cdd1</_id>
+		</ISubsystem>
 		<IComponent type="e">
 			<fileName type="a">DefaultComponent</fileName>
 			<_id type="a">GUID 3c7fe46b-de36-4586-b181-58bae0c5164d</_id>
